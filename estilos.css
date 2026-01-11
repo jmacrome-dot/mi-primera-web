@@ -1,0 +1,104 @@
+body /* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #739dc7;
+    color: #4d1f1f;
+}
+
+/* Contenedor principal */
+.contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #d6cce6;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(19, 15, 82, 0.1);
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #020811;
+    margin-bottom: 18px;
+}
+
+/* Subtítulo */
+h2 {
+    text-align: center;
+    color: #043124;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+/* Texto */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Lista de servicios */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #eef3f7;
+    margin: 8px 0;
+    padding: 10px;
+    border-left: 4px solid #4a6fa5;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #777;
+}
+/* Responsive para celulares */
+@media (max-width: 600px) {
+
+    .contenedor {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #3a5a85;
+}
+
+
+
+
+
